@@ -8,52 +8,52 @@ Versão gratuita\
 Link para conversa: https://chatgpt.com/share/6b0ec72a-d4ac-83e9-8217-6817bbc721ca\
 
 # Parte 2 - Explicação conceitual
-Pergunta 1: "Explique o que são structs e ponteiros em C"
-Pergunta 2 (Mais elaborada): "Irei fazer uma prova de algoritmos e programação e estou estudando os conteúdos de structs e ponteiros em C, gostaria que você me explicasse estes dois assuntos com exemplos práticos e questões de prova"
-Diferenças entre as duas respostas: A resposta para a primeira pergunta foi bem mais ampla, com pouco aprofudamento. A segunda resposta, no entanto, já foi bem mais guiada e específica para atender o meu contexto e objetivo.
+Pergunta 1: "Explique o que são structs e ponteiros em C"\
+Pergunta 2 (Mais elaborada): "Irei fazer uma prova de algoritmos e programação e estou estudando os conteúdos de structs e ponteiros em C, gostaria que você me explicasse estes dois assuntos com exemplos práticos e questões de prova"\
+Diferenças entre as duas respostas: A resposta para a primeira pergunta foi bem mais ampla, com pouco aprofudamento. A segunda resposta, no entanto, já foi bem mais guiada e específica para atender o meu contexto e objetivo.\
 
 # Parte 3 - Geração de código
-Prompt: "Você pode realizar a geração de um pequeno programa? Não tenho preferência por nenhuma linguagem."
-Código gerado:
+Prompt: "Você pode realizar a geração de um pequeno programa? Não tenho preferência por nenhuma linguagem."\
+Código gerado:\
 
-#include <stdio.h>
+#include <stdio.h>\
 
-struct Aluno {
-    int matricula;
-    float nota;
-};
+struct Aluno {\
+    int matricula;\
+    float nota;\
+};\
 
-void alteraNota(struct Aluno *a, float novaNota) {
-    a->nota = novaNota;
-}
+void alteraNota(struct Aluno *a, float novaNota) {\
+    a->nota = novaNota;\
+}\
 
-void imprimeAluno(struct Aluno a) {
-    printf("\nMatricula: %d\n", a.matricula);
-    printf("Nota: %.2f\n", a.nota);
-}
+void imprimeAluno(struct Aluno a) {\
+    printf("\nMatricula: %d\n", a.matricula);\
+    printf("Nota: %.2f\n", a.nota);\
+}\
 
-int main() {
-    struct Aluno aluno1 = {1234, 7.5};
+int main() {\
+    struct Aluno aluno1 = {1234, 7.5};\
 
-    struct Aluno *p = &aluno1;
+    struct Aluno *p = &aluno1;\
 
-    printf("Dados iniciais:");
-    imprimeAluno(aluno1);
+    printf("Dados iniciais:");\
+    imprimeAluno(aluno1);\
 
-    alteraNota(p, 9.0);
+    alteraNota(p, 9.0);\
 
-    printf("\nDados apos alteracao:");
-    imprimeAluno(aluno1);
+    printf("\nDados apos alteracao:");\
+    imprimeAluno(aluno1);\
 
-    printf("\nAcessando pela seta: %.2f\n", p->nota);
+    printf("\nAcessando pela seta: %.2f\n", p->nota);\
 
-    return 0;
-}
-Explicação do código: O código gerado contém 2 funções além da main, e uma struct. A struct agrupa as informações sobre o aluno, a função alteraNota muda o valor da nota do aluno, e a função imprimeAluno apenas imprime as informações da struct Aluno. Na main, é possivel ver a criação da variável aluno1 do tipo Aluno com suas devidas informações, tanto como o número da matrícula e o valor da nota. As funções auxiliares à main são usadas através da variável aluno1, e esse programa tem como intuito mudar o valor da nota de um aluno.
-Análise crítica da solução: É um código simples e que, a IA escolheu esse programa, devido às conversas anteriores, em que eu pedia a explicação de structs e ponteiros em C.
+    return 0;\
+}\
+Explicação do código: O código gerado contém 2 funções além da main, e uma struct. A struct agrupa as informações sobre o aluno, a função alteraNota muda o valor da nota do aluno, e a função imprimeAluno apenas imprime as informações da struct Aluno. Na main, é possivel ver a criação da variável aluno1 do tipo Aluno com suas devidas informações, tanto como o número da matrícula e o valor da nota. As funções auxiliares à main são usadas através da variável aluno1, e esse programa tem como intuito mudar o valor da nota de um aluno.\
+Análise crítica da solução: É um código simples e que, a IA escolheu esse programa, devido às conversas anteriores, em que eu pedia a explicação de structs e ponteiros em C.\
 
-Novo prompt: "Você pode refazer esse programa como um programador experiente, com exemplos de entrada e saída e com comentários?"
-Novo código gerado:
+Novo prompt: "Você pode refazer esse programa como um programador experiente, com exemplos de entrada e saída e com comentários?"\
+Novo código gerado:\
 
 
 #include <stdio.h>
@@ -146,65 +146,65 @@ int main() {
 
     return 0;
 }
-Exemplos de entrada e saída
-Exemplo 1 — Execução normal
-Entrada do usuário
+Exemplos de entrada e saída\
+Exemplo 1 — Execução normal\
+Entrada do usuário\
 
-Digite a matricula: 2026101
-Digite o nome: Maria Silva
-Digite a nota (0 a 10): 7.5
-Digite a nova nota: 9.0
+Digite a matricula: 2026101\
+Digite o nome: Maria Silva\
+Digite a nota (0 a 10): 7.5\
+Digite a nova nota: 9.0\
 
-Saída do programa
+Saída do programa\
 
-=== Cadastro de aluno ===
+=== Cadastro de aluno ===\
 
---- Dados do aluno ---
-Matricula: 2026101
-Nome: Maria Silva
-Nota: 7.50
+--- Dados do aluno ---\
+Matricula: 2026101\
+Nome: Maria Silva\
+Nota: 7.50\
 
-Nota alterada com sucesso!
+Nota alterada com sucesso!\
 
---- Dados do aluno ---
-Matricula: 2026101
-Nome: Maria Silva
-Nota: 9.00
+--- Dados do aluno ---\
+Matricula: 2026101\
+Nome: Maria Silva\
+Nota: 9.00\
 
-Nota acessada pelo ponteiro: 9.00
+Nota acessada pelo ponteiro: 9.00\
 
-Exemplo 2 — Nota inválida no cadastro
-Entrada do usuário
+Exemplo 2 — Nota inválida no cadastro\
+Entrada do usuário\
 
-Digite a matricula: 2026102
-Digite o nome: Pedro Souza
-Digite a nota (0 a 10): 12
-Digite a nota (0 a 10): -2
-Digite a nota (0 a 10): 8.5
-Digite a nova nota: 11
+Digite a matricula: 2026102\
+Digite o nome: Pedro Souza\
+Digite a nota (0 a 10): 12\
+Digite a nota (0 a 10): -2\
+Digite a nota (0 a 10): 8.5\
+Digite a nova nota: 11\
 
-Saída do programa
+Saída do programa\
+\
+Nota invalida! Digite uma nota entre 0 e 10.\
+Nota invalida! Digite uma nota entre 0 e 10.\
 
-Nota invalida! Digite uma nota entre 0 e 10.
-Nota invalida! Digite uma nota entre 0 e 10.
+--- Dados do aluno ---\
+Matricula: 2026102\
+Nome: Pedro Souza\
+Nota: 8.50\
 
---- Dados do aluno ---
-Matricula: 2026102
-Nome: Pedro Souza
-Nota: 8.50
+Nota invalida. A nota anterior foi mantida.\
 
-Nota invalida. A nota anterior foi mantida.
+--- Dados do aluno ---\
+Matricula: 2026102\
+Nome: Pedro Souza\
+Nota: 8.50\
 
---- Dados do aluno ---
-Matricula: 2026102
-Nome: Pedro Souza
-Nota: 8.50
+Nota acessada pelo ponteiro: 8.50\
 
-Nota acessada pelo ponteiro: 8.50
-
-1. As respostas diferem, principalmente pelo nível de complexidade.
-2. O assistente de IA foi fiel.
-3. Foi compreendido a solução, ainda mais com os comentários no programa.
-4. A verificação se dá por meio dos exemplos de entrada e saída e pela leitura do código.
+1. As respostas diferem, principalmente pelo nível de complexidade.\
+2. O assistente de IA foi fiel.\
+3. Foi compreendido a solução, ainda mais com os comentários no programa.\
+4. A verificação se dá por meio dos exemplos de entrada e saída e pela leitura do código.\
 
 
