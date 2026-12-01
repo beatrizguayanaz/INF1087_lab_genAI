@@ -2,10 +2,10 @@
 ## Aluna Beatriz Guayanaz
 
 # Parte 1 - Escolha da ferramente
-IA a ser utilizada: ChatGPT
-Data de Uso: 1/12/2026
-Versão gratuita
-Link para conversa:
+IA a ser utilizada: ChatGPT\
+Data de Uso: 1/12/2026\
+Versão gratuita\
+Link para conversa: https://chatgpt.com/share/6b0ec72a-d4ac-83e9-8217-6817bbc721ca\
 
 # Parte 2 - Explicação conceitual
 Pergunta 1: "Explique o que são structs e ponteiros em C"
